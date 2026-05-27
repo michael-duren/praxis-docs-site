@@ -1,0 +1,136 @@
+[project]
+
+site_name = "Praxis"
+site_description = "Praxis — a terminal-native AI cognitive runtime for adaptive, composable, context-aware AI workflows."
+site_author = "Michael Duren"
+site_url = "https://michael-duren.github.io/praxis-docs-site/"
+repo_url = "https://github.com/michael-duren/praxis"
+repo_name = "michael-duren/praxis"
+edit_uri = "https://github.com/michael-duren/praxis-docs-site/edit/main/docs/"
+
+copyright = """
+Copyright &copy; 2026 Michael Duren
+"""
+
+nav = [
+  { "Home" = "index.md" },
+  { "Get started" = [
+    { "Install" = "get-started/install.md" },
+    { "Quick start" = "get-started/quick-start.md" },
+    { "Configuration" = "get-started/configuration.md" },
+  ] },
+  { "Concepts" = [
+    { "Architecture" = "concepts/architecture.md" },
+    { "Cognitive Profiles" = "concepts/cognitive-profiles.md" },
+    { "Runtime Modes" = "concepts/runtime-modes.md" },
+    { "Workspace" = "concepts/workspace.md" },
+    { "Pedagogy" = "concepts/pedagogy.md" },
+    { "Memory" = "concepts/memory.md" },
+    { "Layered composition" = "concepts/layered-composition.md" },
+  ] },
+  { "CLI" = [
+    { "Overview" = "cli/overview.md" },
+    { "praxis init" = "cli/init.md" },
+    { "praxis profile" = "cli/profile.md" },
+    { "praxis mode" = "cli/mode.md" },
+    { "praxis workspace" = "cli/workspace.md" },
+    { "praxis module" = "cli/module.md" },
+    { "praxis familiarity" = "cli/familiarity.md" },
+  ] },
+  { "TUI" = [
+    { "Overview" = "tui/overview.md" },
+    { "Keybindings" = "tui/keybindings.md" },
+  ] },
+  { "Providers" = "providers.md" },
+  { "Plugins" = [
+    { "Overview" = "plugins/overview.md" },
+    { "Authoring" = "plugins/authoring.md" },
+  ] },
+  { "Marketplace" = [
+    { "Overview" = "marketplace/overview.md" },
+    { "Authoring packages" = "marketplace/authoring.md" },
+  ] },
+  { "Reference" = [
+    { "Configuration schema" = "reference/configuration.md" },
+    { "Roadmap" = "reference/roadmap.md" },
+  ] },
+]
+
+[project.theme]
+language = "en"
+
+features = [
+  "announce.dismiss",
+  "content.action.edit",
+  "content.action.view",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[project.theme.icon]
+logo = "lucide/terminal"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/michael-duren/praxis"
+
+[project.markdown_extensions.abbr]
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.def_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.toc]
+permalink = true
+[project.markdown_extensions.pymdownx.betterem]
+[project.markdown_extensions.pymdownx.caret]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_generator = "zensical.extensions.emoji.to_svg"
+emoji_index = "zensical.extensions.emoji.twemoji"
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+line_spans = "__span"
+pygments_lang_class = true
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.pymdownx.magiclink]
+[project.markdown_extensions.pymdownx.mark]
+[project.markdown_extensions.pymdownx.smartsymbols]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+combine_header_slug = true
+[project.markdown_extensions.pymdownx.tasklist]
+custom_checkbox = true
+[project.markdown_extensions.pymdownx.tilde]
